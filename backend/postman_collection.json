@@ -1,0 +1,200 @@
+{
+  "info": {
+    "name": "UTS PPMP API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Item Type",
+      "item": [
+        {
+          "name": "Get All Item Types",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/item_type",
+              "host": ["{{base_url}}"],
+              "path": ["api", "item_type"]
+            }
+          }
+        },
+        {
+          "name": "Get Item Type by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/item_type/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "item_type", "1"]
+            }
+          }
+        },
+        {
+          "name": "Create Item Type",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nama_tipe\":\"Laptop\",\"keterangan\":\"Perangkat komputer portabel\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/item_type",
+              "host": ["{{base_url}}"],
+              "path": ["api", "item_type"]
+            }
+          }
+        },
+        {
+          "name": "Update Item Type",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nama_tipe\":\"Desktop\",\"keterangan\":\"Komputer meja\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/item_type/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "item_type", "1"]
+            }
+          }
+        },
+        {
+          "name": "Delete Item Type",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/item_type/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "item_type", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Asset",
+      "item": [
+        {
+          "name": "Get All Assets",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/asset",
+              "host": ["{{base_url}}"],
+              "path": ["api", "asset"]
+            }
+          }
+        },
+        {
+          "name": "Get Asset by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/asset/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "asset", "1"]
+            }
+          }
+        },
+        {
+          "name": "Create Asset",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"type_id\":1,\"nama_aset\":\"Laptop Dell\",\"spesifikasi\":\"Intel i5, 8GB RAM\",\"tahun_beli\":2023}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/asset",
+              "host": ["{{base_url}}"],
+              "path": ["api", "asset"]
+            }
+          }
+        },
+        {
+          "name": "Update Asset",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"type_id\":1,\"nama_aset\":\"Laptop HP\",\"spesifikasi\":\"Intel i7, 16GB RAM\",\"tahun_beli\":2024}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/asset/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "asset", "1"]
+            }
+          }
+        },
+        {
+          "name": "Delete Asset",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/asset/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "asset", "1"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
